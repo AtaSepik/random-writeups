@@ -22,7 +22,9 @@
 ---
 
 ## Overview
-The room hosts a webapp with vulnerabilities which will lead to RCE into user pivoting into root.
+The room features a seemingly unwinnable browser game with an insecure score validation mechanism. By abusing the application's trust in client-side data, we gain access to a restricted area where an OS command injection vulnerability leads to remote code execution (RCE).
+
+From there, we'll enumerate the Linux machine, pivot to another local user through insecure credential management and use a directory that executes commands at elevated privilege.
 
 ---
 
@@ -156,7 +158,8 @@ Nothing interesting here. We can also take a look at keygen.py:
 That's interesting. It says it "regenerates" the user "operator"'s password. We know that user exists because he had a folder in /home directory.
 Let's try running it.
 
-<img width="482" height="71" alt="image" src="https://github.com/user-attachments/assets/dac7a07e-6c5b-47ba-b998-a18cbbd538ca" />
+<img width="482" height="71" alt="image" src="https://github.com/user-attachments/assets/ebf67477-47dc-4e78-8cc3-c05879a3be0e" />
+
 
 Okay we got "something" that's supposed to be operator's password. Let's try switching users
 
