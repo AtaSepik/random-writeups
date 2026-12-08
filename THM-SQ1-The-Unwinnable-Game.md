@@ -22,7 +22,7 @@
 ---
 
 ## Overview
-The room hosts a webapp with vulnerabilities which will lead to RCE into lateral movement into root.
+The room hosts a webapp with vulnerabilities which will lead to RCE into user pivoting into root.
 
 ---
 
