@@ -1,4 +1,4 @@
-# TryHackMe – [Room Name] Writeup
+# TryHackMe – SQ1: The Unwinnable Game Writeup
 
 | | |
 |---|---|
