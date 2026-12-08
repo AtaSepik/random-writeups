@@ -7,6 +7,7 @@
 | **Category** | Web and Linux |
 
 > **Disclaimer:** This is my first writeup, so if I'm doing something wrong or bad, please let me know!
+> I got help from AI only for the GFM syntax because it's my first writeup. I want to be transparent about AI usage.
 > Flags and passwords are redacted (if I don't forget). Try the room yourself first.
 
 ---
